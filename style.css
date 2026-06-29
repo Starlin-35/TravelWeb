@@ -1,0 +1,123 @@
+.homepage{
+     position: relative;
+     overflow: hidden;
+}
+
+.homeimage{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.homeimagehover{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transition: 0.4s ease;
+}
+.homepage:hover .homeimage{
+   transform: scale(1.1);
+}
+.homepage:hover .homeimagehover{
+   opacity: 1;
+}
+.dreamvacation{
+   background-position:  center right; 
+   background-size: 70%;
+   background-repeat: no-repeat;
+   background-image: url(./bg-01.png);
+    
+}
+.adventure{
+   position: relative;
+   width: 100%;
+   height: 400px;
+}
+.adventurehover{
+    display:none;
+    position: absolute;
+   background-color: rgba(31, 29, 29, 0.358);
+   width:100%;
+   height: 100%;
+}
+
+.adventure:hover .adventurehover{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   
+}
+.adventure:hover .greeece{
+    display: none;
+    opacity: 0;
+}
+
+.greeece:hover{
+    display: none;
+}
+ .greece{
+   display: none;
+}
+
+
+.services{
+   background-image: linear-gradient(to top, rgba(0, 0, 0, 0.349), rgba(0, 0, 0, 0.441)),url('./i-parallax-16.jpeg');
+   background-position: center;
+   background-size:cover;
+}
+
+footer{
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.973), rgba(0, 0, 0, 0.886)),url('./i-parallax-20-1024x683.jpeg');
+   background-position: center;
+   background-size:cover;
+}
+
+@media (max-width: 991px) {
+  .dreamvacation button{
+    width: 100% !important;
+  }
+
+  .card .position-absolute{
+    position: static !important;
+    width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .adventure{
+    width: 100% !important;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  h6{
+    font-size: 50px !important;
+  }
+
+  .dreamvacation p[style]{
+    font-size: 35px !important;
+  }
+
+  .services h5{
+    font-size: 35px !important;
+  }
+
+  footer h5{
+    font-size: 32px !important;
+    width: 100% !important;
+  }
+
+  .row{
+    row-gap: 20px;
+  }
+}
